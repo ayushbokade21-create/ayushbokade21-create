@@ -38,7 +38,7 @@ I’m using GitHub to document my progress, publish projects, and improve my pra
 ## 🤝 Connect With Me
 
 - **GitHub:** [@YOUR-GITHUB-USERNAME](https://github.com/ayushbokade21-create)
-- **LinkedIn:** [Add your LinkedIn profile](https://www.linkedin.com/in/ayush-bokade-7b87643a9)
+- **LinkedIn:** [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayush-bokade-7b87643a9)
 
 ---
 
