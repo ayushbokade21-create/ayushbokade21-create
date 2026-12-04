@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Ayush Bokade 👋
 
-<!--
-**ayushbokade21-create/ayushbokade21-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Science & Generative AI Learner
 
-Here are some ideas to get you started:
+I'm currently pursuing a **Data Science and Generative AI course** at **SparrowAI Research and Development Center, Nagpur**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about learning how data, machine learning, and generative AI can be used to solve real-world problems. I use GitHub to share my learning journey, practice projects, and experiments.
+
+---
+
+## 🎯 About Me
+
+- 🎓 Learning **Data Science and Generative AI**
+- 🏫 Training at **SparrowAI Research and Development Center, Nagpur**
+- 📊 Interested in data analysis, machine learning, and AI
+- 🌱 Continuously learning and building practical projects
+- 🤝 Open to connecting, collaborating, and learning with others
+
+## 🧰 Skills & Technologies
+
+*Add the tools you've worked with as you learn them.*
+
+- **Programming:** Python
+- **Data Science:** Data Analysis, Data Visualization
+- **AI & Machine Learning:** Machine Learning, Generative AI
+- **Tools:** Git, GitHub, Jupyter Notebook
+
+## 📌 Featured Projects
+
+Here are some projects from my learning journey:
+
+- **Coming soon:** I'll add my Data Science and Generative AI projects here.
+
+## 📈 My GitHub Journey
+
+I’m using GitHub to document my progress, publish projects, and improve my practical skills in Data Science and Generative AI.
+
+## 🤝 Connect With Me
+
+- **GitHub:** [@YOUR-GITHUB-USERNAME](https://github.com/YOUR-GITHUB-USERNAME)
+- **LinkedIn:** [Add your LinkedIn profile](https://www.linkedin.com/)
+
+---
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and follow my learning journey.
